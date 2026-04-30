@@ -13,6 +13,8 @@ spec:
       labels:
         app: finance-backend
     spec:
+      imagePullSecrets:
+        - name: dockerhub-secret
       containers:
         - name: finance-backend
           image: basoretechnologies/finance-backend:dev
